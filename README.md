@@ -18,14 +18,6 @@ Currently I am trying to build some stuff that would make me an Absolute Goated 
 
 ## Open Source
 
-Active contributor to [Mesa](https://github.com/mesa/mesa), an open-source Python framework for agent-based modeling.
-
-My contributions focus on:
-- Bug investigation and resolution.
-- Performance optimization and benchmarking.
-- Regression testing and code reliability.
-- Simulation and visualization systems.
-
 [View my Mesa contributions](https://github.com/mesa/mesa/pulls?q=is%3Apr+author%3Aarzaanxeng)
 
 ## Research ( Currently Working ):
