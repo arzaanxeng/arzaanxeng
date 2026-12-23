@@ -1,5 +1,4 @@
 
-# Syed Arzaan
 
 **Electrical Engineering Undergraduate · AI/ML · Open Source**
 
